@@ -126,8 +126,8 @@ const Index = () => {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background/50 to-background" />
         
-        <div className="container mx-auto px-6 relative z-10 text-center">
-          <h1 className="text-7xl md:text-9xl font-bold mb-6 text-neon animate-fade-in">
+        <div className="container mx-auto px-6 relative z-10 text-center perspective-container">
+          <h1 className="text-7xl md:text-9xl font-bold mb-6 text-foreground animate-fade-in drop-shadow-[0_0_30px_rgba(255,255,255,0.5)]">
             Solar System
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto mb-12 animate-fade-in">

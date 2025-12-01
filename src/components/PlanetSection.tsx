@@ -49,18 +49,21 @@ export const PlanetSection = ({ name, image, description, facts, color }: Planet
       />
 
       <div
-        className={`container mx-auto grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 ${
+        className={`container mx-auto grid md:grid-cols-2 gap-12 items-center transition-all duration-1000 perspective-container ${
           isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-20"
         }`}
       >
         {/* Planet image */}
-        <div className="relative animate-float">
+        <div className="relative animate-float group" style={{ perspective: "800px" }}>
           <div className="absolute inset-0 blur-3xl opacity-40" style={{ background: color }} />
           <img
             src={image}
             alt={name}
-            className="relative rounded-2xl w-full h-auto shadow-2xl animate-glow-pulse"
-            style={{ boxShadow: `0 0 60px ${color}` }}
+            className="relative rounded-2xl w-full h-auto shadow-2xl animate-glow-pulse transition-transform duration-500 group-hover:scale-105"
+            style={{ 
+              boxShadow: `0 0 60px ${color}`,
+              transform: "rotateY(-5deg) rotateX(2deg)",
+            }}
           />
         </div>
 
