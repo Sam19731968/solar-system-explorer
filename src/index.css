@@ -90,4 +90,21 @@ All colors MUST be HSL.
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
+
+  .text-neon {
+    color: hsl(var(--cosmic-orange));
+    text-shadow: 
+      0 0 10px hsl(var(--cosmic-orange) / 0.8),
+      0 0 20px hsl(var(--cosmic-orange) / 0.6),
+      0 0 40px hsl(var(--cosmic-orange) / 0.4),
+      0 0 80px hsl(var(--cosmic-amber) / 0.3);
+    animation: neon-flicker 3s ease-in-out infinite;
+  }
+}
+
+@keyframes neon-flicker {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+  52% { opacity: 1; }
+  54% { opacity: 0.9; }
 }

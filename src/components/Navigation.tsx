@@ -26,7 +26,7 @@ export const Navigation = () => {
   }, []);
 
   const scrollToPlanet = (index: number) => {
-    const section = document.querySelector(`section[data-planet="${planets[index]}"]`);
+    const section = document.querySelector(`[data-planet="${planets[index]}"]`);
     section?.scrollIntoView({ behavior: "smooth" });
   };
 
