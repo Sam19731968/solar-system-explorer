@@ -2,7 +2,7 @@ import { CursorEffect } from "@/components/CursorEffect";
 import { StarField } from "@/components/StarField";
 import { PlanetSection } from "@/components/PlanetSection";
 import { Navigation } from "@/components/Navigation";
-import solarSystemHero from "@/assets/solar-system-hero.jpg";
+import heroBackground from "@/assets/hero-background.jpg";
 import mercury from "@/assets/mercury.jpg";
 import venus from "@/assets/venus.jpg";
 import earth from "@/assets/earth.jpg";
@@ -121,13 +121,13 @@ const Index = () => {
       {/* Hero Section */}
       <section className="min-h-screen flex items-center justify-center relative overflow-hidden">
         <div
-          className="absolute inset-0 bg-cover bg-center opacity-40"
-          style={{ backgroundImage: `url(${solarSystemHero})` }}
+          className="absolute inset-0 bg-cover bg-center opacity-60"
+          style={{ backgroundImage: `url(${heroBackground})` }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background/50 to-background" />
         
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h1 className="text-7xl md:text-9xl font-bold mb-6 text-gradient-cosmic animate-fade-in">
+          <h1 className="text-7xl md:text-9xl font-bold mb-6 text-neon animate-fade-in">
             Solar System
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto mb-12 animate-fade-in">
