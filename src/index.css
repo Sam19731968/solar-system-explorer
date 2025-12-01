@@ -100,6 +100,20 @@ All colors MUST be HSL.
       0 0 80px hsl(var(--cosmic-amber) / 0.3);
     animation: neon-flicker 3s ease-in-out infinite;
   }
+
+  .perspective-container {
+    perspective: 1000px;
+    transform-style: preserve-3d;
+  }
+
+  .perspective-tilt {
+    transform: rotateX(5deg) translateZ(0);
+    transform-style: preserve-3d;
+  }
+
+  .perspective-float {
+    transform: translateZ(50px);
+  }
 }
 
 @keyframes neon-flicker {
