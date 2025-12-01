@@ -70,13 +70,13 @@ export const PlanetSection = ({ name, image, description, facts, color }: Planet
         {/* Planet info */}
         <div className="space-y-6">
           <h2
-            className="text-6xl md:text-7xl font-bold mb-4"
+            className="text-5xl md:text-6xl font-space font-normal tracking-[0.2em] uppercase mb-4"
             style={{ color: color }}
           >
             {name}
           </h2>
           
-          <p className="text-lg text-muted-foreground leading-relaxed">
+          <p className="text-lg font-body font-light tracking-wide text-muted-foreground leading-relaxed">
             {description}
           </p>
 
