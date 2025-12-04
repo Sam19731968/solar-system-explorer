@@ -49,7 +49,7 @@ export const Navigation = () => {
             {planet}
           </span>
           <div
-            className={`w-3 h-3 rounded-full border-2 border-cosmic-orange transition-all duration-300 ${
+            className={`w-4 h-4 rounded-full border-2 border-cosmic-orange transition-all duration-300 ${
               activeSection === index
                 ? "bg-cosmic-orange cosmic-glow scale-125"
                 : "bg-transparent group-hover:bg-cosmic-orange/50"
